@@ -49,20 +49,25 @@
     ]
   },
   "corpus": {
+    "doc_count": 3,
+    "chunk_count": 9,
     "documents": [
       {
         "doc_id": "doc01",
         "title": "2026 应届硕士 Offer 对比个人私有档案（案例一）",
+        "source_path": "data/corpus/01_career_offer_comparison.md",
         "chunk_count": 3
       },
       {
         "doc_id": "doc02",
         "title": "高校团队“智剪多智能体”SaaS 商业化立项计划书（案例二）",
+        "source_path": "data/corpus/02_ai_agent_startup_prd.md",
         "chunk_count": 3
       },
       {
         "doc_id": "doc03",
         "title": "2026 硕士毕业课题与科研路线备忘录（案例三）",
+        "source_path": "data/corpus/03_cuc_grad_research_options.md",
         "chunk_count": 3
       }
     ]
@@ -71,7 +76,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 1,
-      "timestamp": "2026-12-22T15:05:24.348510Z",
+      "timestamp": "2026-12-22T15:31:03.777410Z",
       "type": "session_started",
       "node": "system",
       "title": "演示回放模式",
@@ -89,7 +94,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 2,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "skill_loaded",
       "node": "system",
       "title": "载入演示规范",
@@ -113,7 +118,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 3,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "skill_loaded",
       "node": "system",
       "title": "载入演示规范",
@@ -135,7 +140,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 4,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "skill_loaded",
       "node": "system",
       "title": "载入演示规范",
@@ -157,7 +162,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 5,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "skill_loaded",
       "node": "system",
       "title": "载入演示规范",
@@ -179,7 +184,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 6,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_registered",
       "node": "system",
       "title": "本地档案",
@@ -201,7 +206,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 7,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_registered",
       "node": "system",
       "title": "定量工具",
@@ -227,7 +232,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 8,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "scope_clarification",
       "node": "scope",
       "title": "案情确认",
@@ -245,7 +250,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 9,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "route_decision",
       "node": "router",
       "title": "演示路径",
@@ -264,7 +269,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 10,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "supervisor_dispatch",
       "node": "supervisor",
       "title": "首轮派发",
@@ -294,7 +299,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 11,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_started",
       "node": "advocate",
       "title": "开始取证",
@@ -312,7 +317,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 12,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_thought",
       "node": "advocate",
       "title": "核查重点",
@@ -332,7 +337,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 13,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_start",
       "node": "advocate",
       "title": "演示工具调用",
@@ -355,7 +360,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 14,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_end",
       "node": "advocate",
       "title": "演示工具结果",
@@ -384,7 +389,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 15,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_compressed",
       "node": "advocate",
       "title": "取证笔记",
@@ -403,7 +408,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 16,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_started",
       "node": "red_team",
       "title": "开始取证",
@@ -421,7 +426,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 17,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_thought",
       "node": "red_team",
       "title": "核查重点",
@@ -441,7 +446,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 18,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_start",
       "node": "red_team",
       "title": "演示工具调用",
@@ -464,7 +469,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 19,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_end",
       "node": "red_team",
       "title": "演示工具结果",
@@ -493,7 +498,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 20,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_compressed",
       "node": "red_team",
       "title": "取证笔记",
@@ -512,7 +517,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 21,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_started",
       "node": "auditor",
       "title": "开始取证",
@@ -530,7 +535,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 22,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_thought",
       "node": "auditor",
       "title": "核查重点",
@@ -551,7 +556,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 23,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_start",
       "node": "auditor",
       "title": "演示工具调用",
@@ -596,7 +601,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 24,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_end",
       "node": "auditor",
       "title": "演示工具结果",
@@ -654,7 +659,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 25,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_start",
       "node": "auditor",
       "title": "演示工具调用",
@@ -688,7 +693,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 26,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "tool_end",
       "node": "auditor",
       "title": "演示工具结果",
@@ -740,7 +745,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 27,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_compressed",
       "node": "auditor",
       "title": "取证笔记",
@@ -759,7 +764,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 28,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "cross_exam_started",
       "node": "cross_exam",
       "title": "交叉质证",
@@ -782,7 +787,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 29,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_started",
       "node": "advocate",
       "title": "开始回应",
@@ -800,7 +805,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 30,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_thought",
       "node": "advocate",
       "title": "核查重点",
@@ -818,7 +823,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 31,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "agent_compressed",
       "node": "advocate",
       "title": "质证回应",
@@ -837,7 +842,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 32,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "claim_verified",
       "node": "verifier",
       "title": "声明核验",
@@ -876,7 +881,7 @@
     {
       "run_id": "gh-demo-deep",
       "seq": 33,
-      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "timestamp": "2026-12-22T15:31:03.780283Z",
       "type": "verdict_complete",
       "node": "judge",
       "title": "演示回放完成",
@@ -918,7 +923,7 @@
           "input": 0,
           "output": 0
         },
-        "duration_sec": 0.002
+        "duration_sec": 0.003
       },
       "tokens": {
         "input": 0,
@@ -930,7 +935,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 1,
-      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "session_started",
       "node": "system",
       "title": "演示回放模式",
@@ -948,7 +953,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 2,
-      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "skill_loaded",
       "node": "system",
       "title": "载入演示规范",
@@ -972,7 +977,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 3,
-      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "skill_loaded",
       "node": "system",
       "title": "载入演示规范",
@@ -994,7 +999,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 4,
-      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "skill_loaded",
       "node": "system",
       "title": "载入演示规范",
@@ -1016,7 +1021,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 5,
-      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "skill_loaded",
       "node": "system",
       "title": "载入演示规范",
@@ -1038,7 +1043,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 6,
-      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "tool_registered",
       "node": "system",
       "title": "本地档案",
@@ -1060,7 +1065,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 7,
-      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "scope_clarification",
       "node": "scope",
       "title": "案情确认",
@@ -1078,7 +1083,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 8,
-      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "route_decision",
       "node": "router",
       "title": "演示路径",
@@ -1097,7 +1102,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 9,
-      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "agent_started",
       "node": "advocate",
       "title": "开始取证",
@@ -1115,7 +1120,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 10,
-      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "agent_thought",
       "node": "advocate",
       "title": "核查重点",
@@ -1135,7 +1140,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 11,
-      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "tool_start",
       "node": "advocate",
       "title": "演示工具调用",
@@ -1158,7 +1163,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 12,
-      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "tool_end",
       "node": "advocate",
       "title": "演示工具结果",
@@ -1187,7 +1192,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 13,
-      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "agent_compressed",
       "node": "advocate",
       "title": "取证笔记",
@@ -1206,7 +1211,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 14,
-      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "claim_verified",
       "node": "verifier",
       "title": "声明核验",
@@ -1245,7 +1250,7 @@
     {
       "run_id": "gh-demo-simple",
       "seq": 15,
-      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "timestamp": "2026-12-22T15:31:03.782611Z",
       "type": "verdict_complete",
       "node": "judge",
       "title": "演示回放完成",
@@ -1283,12 +1288,25 @@
     {
       "run_id": "gh-demo-deep",
       "question": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？",
-      "mode": "deep",
+      "pipeline_mode": "deep",
       "resolved_mode": "deep",
       "demo_mode": true,
-      "status": "complete",
-      "created_at": "2026-12-22T15:05:24.348510Z",
+      "max_concurrent": 3,
+      "max_rounds": 2,
+      "use_rag": true,
+      "use_mcp": true,
+      "use_web": false,
+      "enabled_skills": [
+        "evidence-triangulation",
+        "premortem-redteam",
+        "quantitative-rigor",
+        "verdict-precision"
+      ],
+      "clarification_reply": "",
+      "status": "completed",
+      "created_at": "2026-12-22T15:31:03.777410Z",
       "duration_sec": 4.8,
+      "event_count": 33,
       "total_tokens": {
         "input": 0,
         "output": 0
@@ -1329,7 +1347,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 1,
-          "timestamp": "2026-12-22T15:05:24.348510Z",
+          "timestamp": "2026-12-22T15:31:03.777410Z",
           "type": "session_started",
           "node": "system",
           "title": "演示回放模式",
@@ -1347,7 +1365,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 2,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "skill_loaded",
           "node": "system",
           "title": "载入演示规范",
@@ -1371,7 +1389,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 3,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "skill_loaded",
           "node": "system",
           "title": "载入演示规范",
@@ -1393,7 +1411,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 4,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "skill_loaded",
           "node": "system",
           "title": "载入演示规范",
@@ -1415,7 +1433,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 5,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "skill_loaded",
           "node": "system",
           "title": "载入演示规范",
@@ -1437,7 +1455,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 6,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_registered",
           "node": "system",
           "title": "本地档案",
@@ -1459,7 +1477,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 7,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_registered",
           "node": "system",
           "title": "定量工具",
@@ -1485,7 +1503,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 8,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "scope_clarification",
           "node": "scope",
           "title": "案情确认",
@@ -1503,7 +1521,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 9,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "route_decision",
           "node": "router",
           "title": "演示路径",
@@ -1522,7 +1540,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 10,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "supervisor_dispatch",
           "node": "supervisor",
           "title": "首轮派发",
@@ -1552,7 +1570,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 11,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_started",
           "node": "advocate",
           "title": "开始取证",
@@ -1570,7 +1588,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 12,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_thought",
           "node": "advocate",
           "title": "核查重点",
@@ -1590,7 +1608,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 13,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_start",
           "node": "advocate",
           "title": "演示工具调用",
@@ -1613,7 +1631,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 14,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_end",
           "node": "advocate",
           "title": "演示工具结果",
@@ -1642,7 +1660,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 15,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_compressed",
           "node": "advocate",
           "title": "取证笔记",
@@ -1661,7 +1679,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 16,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_started",
           "node": "red_team",
           "title": "开始取证",
@@ -1679,7 +1697,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 17,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_thought",
           "node": "red_team",
           "title": "核查重点",
@@ -1699,7 +1717,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 18,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_start",
           "node": "red_team",
           "title": "演示工具调用",
@@ -1722,7 +1740,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 19,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_end",
           "node": "red_team",
           "title": "演示工具结果",
@@ -1751,7 +1769,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 20,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_compressed",
           "node": "red_team",
           "title": "取证笔记",
@@ -1770,7 +1788,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 21,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_started",
           "node": "auditor",
           "title": "开始取证",
@@ -1788,7 +1806,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 22,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_thought",
           "node": "auditor",
           "title": "核查重点",
@@ -1809,7 +1827,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 23,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_start",
           "node": "auditor",
           "title": "演示工具调用",
@@ -1854,7 +1872,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 24,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_end",
           "node": "auditor",
           "title": "演示工具结果",
@@ -1912,7 +1930,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 25,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_start",
           "node": "auditor",
           "title": "演示工具调用",
@@ -1946,7 +1964,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 26,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "tool_end",
           "node": "auditor",
           "title": "演示工具结果",
@@ -1998,7 +2016,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 27,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_compressed",
           "node": "auditor",
           "title": "取证笔记",
@@ -2017,7 +2035,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 28,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "cross_exam_started",
           "node": "cross_exam",
           "title": "交叉质证",
@@ -2040,7 +2058,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 29,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_started",
           "node": "advocate",
           "title": "开始回应",
@@ -2058,7 +2076,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 30,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_thought",
           "node": "advocate",
           "title": "核查重点",
@@ -2076,7 +2094,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 31,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "agent_compressed",
           "node": "advocate",
           "title": "质证回应",
@@ -2095,7 +2113,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 32,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "claim_verified",
           "node": "verifier",
           "title": "声明核验",
@@ -2134,7 +2152,7 @@
         {
           "run_id": "gh-demo-deep",
           "seq": 33,
-          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "timestamp": "2026-12-22T15:31:03.780283Z",
           "type": "verdict_complete",
           "node": "judge",
           "title": "演示回放完成",
@@ -2176,7 +2194,7 @@
               "input": 0,
               "output": 0
             },
-            "duration_sec": 0.002
+            "duration_sec": 0.003
           },
           "tokens": {
             "input": 0,

@@ -13,7 +13,7 @@ function loadDemoData() {
 
 export const health = async () => (await loadDemoData()).health;
 export const corpus = async () => (await loadDemoData()).corpus;
-export const history = async () => ({ items: (await loadDemoData()).history });
+export const history = async () => (await loadDemoData()).history;
 
 export async function record(id) {
   const data = await loadDemoData();
