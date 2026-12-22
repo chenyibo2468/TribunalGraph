@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tribunal-graph"
+version = "0.1.0"
+description = "TribunalGraph: Adversarial Decision Tribunal & Red-Blue Multi-Agent Stress-Testing Engine"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "langchain>=0.3.20",
+    "langchain-openai>=0.3.10",
+    "langgraph>=0.3.20",
+    "mcp>=1.6.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.8.0",
+    "python-dotenv>=1.0.1",
+    "httpx>=0.28.0",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.5.0",
+    "pyyaml>=6.0.2",
+    "python-multipart>=0.0.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.25.0",
+]
+zh = [
+    "jieba>=0.42.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["src"]
