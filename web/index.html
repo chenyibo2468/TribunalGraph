@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>TribunalGraph · 决策推演法庭</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/app.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="court" viewBox="0 0 32 32">
+      <path fill="currentColor" stroke="none" d="M1 9 16 2l15 7v1H1zM3 12h26v2H3zm2 3h3v10H5zm6 0h3v10h-3zm7 0h3v10h-3zm6 0h3v10h-3zM3 26h26v1.5H3zM1 29h30v1.5H1z"/>
+    </symbol>
+    <symbol id="flow" viewBox="0 0 24 24">
+      <rect x="9" y="3" width="6" height="6" rx="1.5"/><rect x="2" y="15" width="6" height="6" rx="1.5"/><rect x="16" y="15" width="6" height="6" rx="1.5"/><path d="M12 9v3m-7 3v-3h14v3"/>
+    </symbol>
+    <symbol id="page" viewBox="0 0 24 24">
+      <path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8m-8 4h6"/>
+    </symbol>
+    <symbol id="clock" viewBox="0 0 24 24">
+      <path d="M3 11a9 9 0 1 1 2 7M3 5v6h5m4-4v5l3 2"/>
+    </symbol>
+    <symbol id="folder" viewBox="0 0 24 24">
+      <path d="M2.5 18V6a2 2 0 0 1 2-2h5l3 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2Zm0-7h19"/>
+    </symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14.4A9.3 9.3 0 0 1 9.6 3.2a9 9 0 1 0 11.2 11.2Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21l5-12 8-3 3 3-3 8-13 4Zm0 0 7-7m4-10 2-2 6 6-2 2"/><circle cx="11" cy="13" r="1.8"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.8q0-2 2-1l12 7.3q1.5.9 0 1.8L8 20.2q-2 1-2-1z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="square" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></symbol>
+    <symbol id="case" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4h8v3M2 12q10 4 20 0m-10 0v4"/></symbol>
+    <symbol id="film" viewBox="0 0 24 24"><path d="M3 10h18v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 10 2 6l18-4 1 4zM7 5l3 3m3-4 3 3"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5-11-5Zm5 3v5q6 5 12 0v-5m4-2v7"/></symbol>
+    <symbol id="tune" viewBox="0 0 24 24"><path d="M3 7h4m5 0h9m-18 10h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></symbol>
+    <symbol id="pulse" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4.5 18 3-9H22"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></symbol>
+    <symbol id="cursor" viewBox="0 0 24 24"><path d="m4 4 16 7-7 2-2 7zM14 14l6 6"/></symbol>
+    <symbol id="live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/></symbol>
+    <symbol id="replay" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="identity">
+      <div class="brand"><svg class="icon"><use href="#court"/></svg>TribunalGraph</div>
+      <span id="health" role="status">连接模型中</span>
+    </div>
+    <nav aria-label="主视图">
+      <span class="nav-indicator"></span>
+      <button data-view="sandbox" aria-current="page"><svg class="icon"><use href="#flow"/></svg>推演沙盘</button>
+      <button data-view="report"><svg class="icon"><use href="#page"/></svg>裁决报告</button>
+      <button data-view="history"><svg class="icon"><use href="#clock"/></svg>档案与历史</button>
+    </nav>
+    <div class="utilities">
+      <button id="library" aria-label="私有档案库"><svg class="icon"><use href="#folder"/></svg><span>私有档案库</span></button>
+      <button id="theme" aria-label="切换至夜间主题"><svg class="icon"><use href="#moon"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="sandbox" class="view" aria-label="推演沙盘">
+      <div class="intake">
+        <form id="question-form">
+          <svg class="icon"><use href="#pen"/></svg>
+          <textarea id="question" rows="1" aria-label="决策问题" placeholder="输入你想推演的决策问题…" spellcheck="false"></textarea>
+          <button class="primary" id="run"><svg class="icon"><use href="#play"/></svg><span>启动推演</span></button>
+        </form>
+        <div class="examples">
+          <span>试试这些</span>
+          <button data-example="offer"><svg class="icon"><use href="#case"/></svg>Offer 抉择</button>
+          <button data-example="startup"><svg class="icon"><use href="#film"/></svg>智剪立项</button>
+          <button data-example="research"><svg class="icon"><use href="#cap"/></svg>课题路线</button>
+          <button id="try-demo" hidden><svg class="icon"><use href="#replay"/></svg>体验演示回放</button>
+          <span id="demo-badge" hidden>演示回放模式 · 智剪 SaaS 固定案例</span>
+        </div>
+        <form id="clarify" class="message" hidden>
+          <label for="reply"></label>
+          <textarea id="reply" rows="2" placeholder="请补充预算、时限或其他约束…" required></textarea>
+          <button class="secondary">补充约束并继续推演</button>
+        </form>
+        <div id="problem" class="message" role="alert" hidden></div>
+      </div>
+      <div class="blueprint">
+        <div class="corner left"><span id="status" role="status">等待推演</span><button id="see-report" hidden>查看裁决报告</button></div>
+        <div class="corner right"><svg class="icon"><use href="#cursor"/></svg>点击节点查看详情</div>
+        <svg id="graph" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="决策法庭有向推演图"></svg>
+      </div>
+    </section>
+    <section id="report" class="view reading" aria-label="裁决报告" hidden></section>
+    <section id="history" class="view reading" aria-label="档案与历史" hidden></section>
+  </main>
+
+  <div id="notice" role="status" hidden><span></span><button aria-label="关闭提示"><svg class="icon"><use href="#close"/></svg></button></div>
+  <div class="dock" aria-label="推演控制台" role="toolbar">
+    <div class="segment" id="strategy" role="group" aria-label="策略模式">
+      <button data-mode="auto" aria-pressed="true">自动路由</button>
+      <button data-mode="simple" aria-pressed="false">快速单兵</button>
+      <button data-mode="deep" aria-pressed="false">深度法庭</button>
+    </div>
+    <div class="segment" id="runtime" role="group" aria-label="运行模式">
+      <button data-demo="false" aria-pressed="true"><svg class="icon"><use href="#live"/></svg>真实推演</button>
+      <button data-demo="true" aria-pressed="false"><svg class="icon"><use href="#replay"/></svg>演示回放</button>
+    </div>
+    <button id="capabilities" aria-expanded="false" aria-controls="settings"><svg class="icon"><use href="#tune"/></svg>能力与并发<svg class="icon"><use href="#up"/></svg></button>
+    <button id="events"><svg class="icon"><use href="#pulse"/></svg>事件流</button>
+    <section id="settings" aria-label="能力与并发" hidden>
+      <h3>智能体技能</h3>
+      <div id="skills"></div>
+      <h3>取证工具</h3>
+      <label>本地 RAG<input type="checkbox" role="switch" name="use_rag"></label>
+      <label>自研 MCP<input type="checkbox" role="switch" name="use_mcp"></label>
+      <label>公开检索<input type="checkbox" role="switch" name="use_web"></label>
+      <h3><label for="concurrency">并发上限 <output for="concurrency">3</output></label></h3>
+      <div class="snap-slider">
+        <div class="track"><i></i></div>
+        <input id="concurrency" type="range" min="1" max="3" value="3" step="0.01">
+        <div class="scale" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div>
+      </div>
+      <small id="demo-note" hidden>固定案例仅回放已录制的工具结果，并发与取证开关仅用于真实推演。</small>
+    </section>
+  </div>
+
+  <div id="shade" aria-hidden="true"></div>
+  <aside id="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" inert>
+    <header><h2 id="drawer-title"></h2><button aria-label="关闭抽屉"><svg class="icon"><use href="#close"/></svg></button></header>
+    <div class="drawer-body"></div>
+  </aside>
+</body>
+</html>

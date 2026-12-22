@@ -1,0 +1,1 @@
+"""TribunalGraph mcp_server."""

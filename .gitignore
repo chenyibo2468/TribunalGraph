@@ -1,4 +1,6 @@
 .env
+.env.*
+!.env.example
 .venv/
 venv/
 __pycache__/
@@ -7,8 +9,17 @@ __pycache__/
 .pytest_cache/
 dist/
 build/
-data/verdict_ledger.db
+data/eval_reports/
+data/tmp*
+data/corpus/tmp????????
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
 data/run_history.json
+data/run_history.json.*
 *.log
 .DS_Store
 Thumbs.db
