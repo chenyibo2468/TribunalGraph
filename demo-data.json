@@ -1,0 +1,2189 @@
+{
+  "health": {
+    "status": "ok",
+    "llm_configured": false,
+    "llm_model": "在线演示版",
+    "tavily_configured": false,
+    "rag_doc_count": 3,
+    "rag_chunk_count": 9,
+    "mcp_ready": true,
+    "skills": [
+      {
+        "id": "evidence-triangulation",
+        "name": "三角信源互证与防幻觉纪律",
+        "description": "要求关键论断尽量结合私有档案与公开检索交叉核验，严格区分事实、推论与未证实假设。",
+        "target_roles": [
+          "advocate",
+          "red_team",
+          "quick_advisor"
+        ],
+        "path": "skills/evidence-triangulation/SKILL.md"
+      },
+      {
+        "id": "premortem-redteam",
+        "name": "红队事前验尸纪律",
+        "description": "假设目标决策在 12 个月后彻底失败，强制倒推最致命的隐藏前提、竞品绞杀与结构性盲区。",
+        "target_roles": [
+          "red_team"
+        ],
+        "path": "skills/premortem-redteam/SKILL.md"
+      },
+      {
+        "id": "quantitative-rigor",
+        "name": "定量审计与禁止心算纪律",
+        "description": "禁止大模型口头心算，强制通过自研 decision-calc-mcp 执行加权评分、蒙特卡洛敏感性与预算工期冲突审计。",
+        "target_roles": [
+          "auditor"
+        ],
+        "path": "skills/quantitative-rigor/SKILL.md"
+      },
+      {
+        "id": "verdict-precision",
+        "name": "首席裁决与翻转条件撰写纪律",
+        "description": "拒绝模棱两可的“视情况而定”，强制输出明确主裁决、置信度区间、核心分歧对质表与可执行翻转条件。",
+        "target_roles": [
+          "judge"
+        ],
+        "path": "skills/verdict-precision/SKILL.md"
+      }
+    ]
+  },
+  "corpus": {
+    "documents": [
+      {
+        "doc_id": "doc01",
+        "title": "2026 应届硕士 Offer 对比个人私有档案（案例一）",
+        "chunk_count": 3
+      },
+      {
+        "doc_id": "doc02",
+        "title": "高校团队“智剪多智能体”SaaS 商业化立项计划书（案例二）",
+        "chunk_count": 3
+      },
+      {
+        "doc_id": "doc03",
+        "title": "2026 硕士毕业课题与科研路线备忘录（案例三）",
+        "chunk_count": 3
+      }
+    ]
+  },
+  "stream_deep": [
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 1,
+      "timestamp": "2026-12-22T15:05:24.348510Z",
+      "type": "session_started",
+      "node": "system",
+      "title": "演示回放模式",
+      "summary": "离线演示回放 · 智剪 SaaS 固定案例",
+      "detail": {
+        "demo_mode": true,
+        "question": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？",
+        "pipeline_mode": "deep"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 2,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "skill_loaded",
+      "node": "system",
+      "title": "载入演示规范",
+      "summary": "三角信源互证与防幻觉纪律",
+      "detail": {
+        "skill_id": "evidence-triangulation",
+        "name": "三角信源互证与防幻觉纪律",
+        "path": "skills/evidence-triangulation/SKILL.md",
+        "target_roles": [
+          "advocate",
+          "red_team",
+          "quick_advisor"
+        ],
+        "content_preview": "先查私有档案，区分事实、推演与待核实假设。"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 3,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "skill_loaded",
+      "node": "system",
+      "title": "载入演示规范",
+      "summary": "红队事前验尸纪律",
+      "detail": {
+        "skill_id": "premortem-redteam",
+        "name": "红队事前验尸纪律",
+        "path": "skills/premortem-redteam/SKILL.md",
+        "target_roles": [
+          "red_team"
+        ],
+        "content_preview": "倒推失败路径，核查乐观假设。"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 4,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "skill_loaded",
+      "node": "system",
+      "title": "载入演示规范",
+      "summary": "定量审计与禁止心算纪律",
+      "detail": {
+        "skill_id": "quantitative-rigor",
+        "name": "定量审计与禁止心算纪律",
+        "path": "skills/quantitative-rigor/SKILL.md",
+        "target_roles": [
+          "auditor"
+        ],
+        "content_preview": "优先审计硬约束与翻转阈值。"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 5,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "skill_loaded",
+      "node": "system",
+      "title": "载入演示规范",
+      "summary": "首席裁决与翻转条件撰写纪律",
+      "detail": {
+        "skill_id": "verdict-precision",
+        "name": "首席裁决与翻转条件撰写纪律",
+        "path": "skills/verdict-precision/SKILL.md",
+        "target_roles": [
+          "judge"
+        ],
+        "content_preview": "明确裁决与可执行的翻转条件。"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 6,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_registered",
+      "node": "system",
+      "title": "本地档案",
+      "summary": "智剪立项计划书",
+      "detail": {
+        "source": "rag",
+        "tools": [
+          {
+            "name": "rag_search",
+            "description": "检索私有档案片段"
+          }
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 7,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_registered",
+      "node": "system",
+      "title": "定量工具",
+      "summary": "预算审计与敏感性分析",
+      "detail": {
+        "source": "mcp",
+        "tools": [
+          {
+            "name": "timeline_budget_audit",
+            "description": "核查串行工期与预算上限"
+          },
+          {
+            "name": "monte_carlo_sensitivity",
+            "description": "采样估算节支对预算的影响"
+          }
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 8,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "scope_clarification",
+      "node": "scope",
+      "title": "案情确认",
+      "summary": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？",
+      "detail": {
+        "need_clarification": false,
+        "clarification_question": "",
+        "case_brief": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 9,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "route_decision",
+      "node": "router",
+      "title": "演示路径",
+      "summary": "工期与预算同时受限，需要三方交叉核查",
+      "detail": {
+        "requested_mode": "deep",
+        "resolved_mode": "deep",
+        "confidence": 1.0,
+        "reason": "工期与预算同时受限，需要三方交叉核查"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 10,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "supervisor_dispatch",
+      "node": "supervisor",
+      "title": "首轮派发",
+      "summary": "三方独立取证",
+      "detail": {
+        "round": 1,
+        "tasks": [
+          {
+            "agent": "advocate",
+            "focus": "核对产品收益与首批付费目标"
+          },
+          {
+            "agent": "red_team",
+            "focus": "审查转化率与交付假设"
+          },
+          {
+            "agent": "auditor",
+            "focus": "核算串行工期和资金缺口"
+          }
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 11,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_started",
+      "node": "advocate",
+      "title": "开始取证",
+      "summary": "核对产品收益与首批付费目标",
+      "detail": {
+        "role": "advocate",
+        "round": 1,
+        "task": "核对产品收益与首批付费目标"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 12,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_thought",
+      "node": "advocate",
+      "title": "核查重点",
+      "summary": "核对产品收益与首批付费目标",
+      "detail": {
+        "role": "advocate",
+        "round": 1,
+        "tools": [
+          "rag_search"
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 13,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_start",
+      "node": "advocate",
+      "title": "演示工具调用",
+      "summary": "rag_search",
+      "detail": {
+        "role": "advocate",
+        "round": 1,
+        "tool": "rag_search",
+        "args": {
+          "query": "智剪 研发周期 预算",
+          "top_k": 1
+        },
+        "source": "rag"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 14,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_end",
+      "node": "advocate",
+      "title": "演示工具结果",
+      "summary": "rag_search",
+      "detail": {
+        "role": "advocate",
+        "round": 1,
+        "tool": "rag_search",
+        "args": {
+          "query": "智剪 研发周期 预算",
+          "top_k": 1
+        },
+        "source": "rag",
+        "result": {
+          "chunk_id": "doc02#c02",
+          "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。"
+        },
+        "ok": true,
+        "duration_ms": 0
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 15,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_compressed",
+      "node": "advocate",
+      "title": "取证笔记",
+      "summary": "先推出脚本和字幕功能，可用小规模试点验证付费意愿。",
+      "detail": {
+        "role": "advocate",
+        "round": 1,
+        "brief": "先推出脚本和字幕功能，可用小规模试点验证付费意愿。",
+        "tool_call_count": 1
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 16,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_started",
+      "node": "red_team",
+      "title": "开始取证",
+      "summary": "审查转化率与交付假设",
+      "detail": {
+        "role": "red_team",
+        "round": 1,
+        "task": "审查转化率与交付假设"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 17,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_thought",
+      "node": "red_team",
+      "title": "核查重点",
+      "summary": "审查转化率与交付假设",
+      "detail": {
+        "role": "red_team",
+        "round": 1,
+        "tools": [
+          "rag_search"
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 18,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_start",
+      "node": "red_team",
+      "title": "演示工具调用",
+      "summary": "rag_search",
+      "detail": {
+        "role": "red_team",
+        "round": 1,
+        "tool": "rag_search",
+        "args": {
+          "query": "智剪 研发周期 预算",
+          "top_k": 1
+        },
+        "source": "rag"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 19,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_end",
+      "node": "red_team",
+      "title": "演示工具结果",
+      "summary": "rag_search",
+      "detail": {
+        "role": "red_team",
+        "round": 1,
+        "tool": "rag_search",
+        "args": {
+          "query": "智剪 研发周期 预算",
+          "top_k": 1
+        },
+        "source": "rag",
+        "result": {
+          "chunk_id": "doc02#c02",
+          "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。"
+        },
+        "ok": true,
+        "duration_ms": 0
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 20,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_compressed",
+      "node": "red_team",
+      "title": "取证笔记",
+      "summary": "首月 10,000 名注册用户及 5% 付费转化率均属假设。",
+      "detail": {
+        "role": "red_team",
+        "round": 1,
+        "brief": "首月 10,000 名注册用户及 5% 付费转化率均属假设。",
+        "tool_call_count": 1
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 21,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_started",
+      "node": "auditor",
+      "title": "开始取证",
+      "summary": "核算串行工期和资金缺口",
+      "detail": {
+        "role": "auditor",
+        "round": 1,
+        "task": "核算串行工期和资金缺口"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 22,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_thought",
+      "node": "auditor",
+      "title": "核查重点",
+      "summary": "核算串行工期和资金缺口",
+      "detail": {
+        "role": "auditor",
+        "round": 1,
+        "tools": [
+          "timeline_budget_audit",
+          "monte_carlo_sensitivity"
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 23,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_start",
+      "node": "auditor",
+      "title": "演示工具调用",
+      "summary": "timeline_budget_audit",
+      "detail": {
+        "role": "auditor",
+        "round": 1,
+        "tool": "timeline_budget_audit",
+        "args": {
+          "max_budget": 35000,
+          "max_weeks": 16,
+          "tasks": [
+            {
+              "name": "脚本引擎",
+              "weeks": 5,
+              "budget": 4000
+            },
+            {
+              "name": "云端渲染",
+              "weeks": 7,
+              "budget": 14000
+            },
+            {
+              "name": "前端上线",
+              "weeks": 6,
+              "budget": 9000
+            },
+            {
+              "name": "推广测试",
+              "weeks": 4,
+              "budget": 15000
+            }
+          ]
+        },
+        "source": "mcp"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 24,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_end",
+      "node": "auditor",
+      "title": "演示工具结果",
+      "summary": "timeline_budget_audit",
+      "detail": {
+        "role": "auditor",
+        "round": 1,
+        "tool": "timeline_budget_audit",
+        "args": {
+          "max_budget": 35000,
+          "max_weeks": 16,
+          "tasks": [
+            {
+              "name": "脚本引擎",
+              "weeks": 5,
+              "budget": 4000
+            },
+            {
+              "name": "云端渲染",
+              "weeks": 7,
+              "budget": 14000
+            },
+            {
+              "name": "前端上线",
+              "weeks": 6,
+              "budget": 9000
+            },
+            {
+              "name": "推广测试",
+              "weeks": 4,
+              "budget": 15000
+            }
+          ]
+        },
+        "source": "mcp",
+        "result": {
+          "total_weeks": 22,
+          "total_budget": 42000,
+          "is_feasible": false,
+          "week_utilization": 1.375,
+          "budget_utilization": 1.2,
+          "conflicts": [
+            "预算超限：42000 > 35000",
+            "工期超限：22 > 16"
+          ]
+        },
+        "ok": true,
+        "duration_ms": 0
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 25,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_start",
+      "node": "auditor",
+      "title": "演示工具调用",
+      "summary": "monte_carlo_sensitivity",
+      "detail": {
+        "role": "auditor",
+        "round": 1,
+        "tool": "monte_carlo_sensitivity",
+        "args": {
+          "base_option_a": 35000,
+          "base_option_b": 42000,
+          "iterations": 2000,
+          "seed": 42,
+          "factors": [
+            {
+              "name": "节支额",
+              "impact_a_min": 0,
+              "impact_a_max": 0,
+              "impact_b_min": -14000,
+              "impact_b_max": 0
+            }
+          ]
+        },
+        "source": "mcp"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 26,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "tool_end",
+      "node": "auditor",
+      "title": "演示工具结果",
+      "summary": "monte_carlo_sensitivity",
+      "detail": {
+        "role": "auditor",
+        "round": 1,
+        "tool": "monte_carlo_sensitivity",
+        "args": {
+          "base_option_a": 35000,
+          "base_option_b": 42000,
+          "iterations": 2000,
+          "seed": 42,
+          "factors": [
+            {
+              "name": "节支额",
+              "impact_a_min": 0,
+              "impact_a_max": 0,
+              "impact_b_min": -14000,
+              "impact_b_max": 0
+            }
+          ]
+        },
+        "source": "mcp",
+        "result": {
+          "option_a_win_rate": 0.487,
+          "option_b_win_rate": 0.513,
+          "tie_rate": 0.0,
+          "delta_p10": -5572.27,
+          "delta_p50": -123.39,
+          "delta_p90": 5537.15,
+          "top_flip_factors": [
+            {
+              "name": "节支额",
+              "flip_threshold": 7000,
+              "sensitivity": 1.0,
+              "reachable": true
+            }
+          ]
+        },
+        "ok": true,
+        "duration_ms": 0
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 27,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_compressed",
+      "node": "auditor",
+      "title": "取证笔记",
+      "summary": "超出 6 周和 7,000 元。假设均匀节支 0 至 14,000 元，48.7% 的样本低于预算。",
+      "detail": {
+        "role": "auditor",
+        "round": 1,
+        "brief": "超出 6 周和 7,000 元。假设均匀节支 0 至 14,000 元，48.7% 的样本低于预算。",
+        "tool_call_count": 2
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 28,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "cross_exam_started",
+      "node": "cross_exam",
+      "title": "交叉质证",
+      "summary": "并行开发能解决 7,000 元的资金缺口吗？",
+      "detail": {
+        "disputes": [
+          {
+            "topic": "并行开发与预算",
+            "attacker": "red_team",
+            "defender": "advocate",
+            "challenge": "并行开发能解决 7,000 元的资金缺口吗？"
+          }
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 29,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_started",
+      "node": "advocate",
+      "title": "开始回应",
+      "summary": "并行开发能解决 7,000 元的资金缺口吗？",
+      "detail": {
+        "role": "advocate",
+        "round": 2,
+        "task": "并行开发能解决 7,000 元的资金缺口吗？"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 30,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_thought",
+      "node": "advocate",
+      "title": "核查重点",
+      "summary": "并行开发能解决 7,000 元的资金缺口吗？",
+      "detail": {
+        "role": "advocate",
+        "round": 2,
+        "tools": []
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 31,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "agent_compressed",
+      "node": "advocate",
+      "title": "质证回应",
+      "summary": "并行只能缩短工期。建议暂缓云端渲染，重新报价后再审。",
+      "detail": {
+        "role": "advocate",
+        "round": 2,
+        "brief": "并行只能缩短工期。建议暂缓云端渲染，重新报价后再审。",
+        "tool_call_count": 0
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 32,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "claim_verified",
+      "node": "verifier",
+      "title": "声明核验",
+      "summary": "已证实、存疑、未证实各一项",
+      "detail": {
+        "total_claims": 3,
+        "verified": 1,
+        "disputed": 1,
+        "unverified": 1,
+        "checks": [
+          {
+            "claim": "串行共 22 周，预算 42,000 元",
+            "status": "verified",
+            "evidence_ref": "timeline_budget_audit",
+            "note": "两项均超过立项上限。"
+          },
+          {
+            "claim": "原方案能在 16 周内上线",
+            "status": "disputed",
+            "evidence_ref": "doc02#c02",
+            "note": "串行计划超期，尚无可行的并行排期。"
+          },
+          {
+            "claim": "首月付费转化率达到 5%",
+            "status": "unverified",
+            "evidence_ref": "",
+            "note": "缺少试点转化数据。"
+          }
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-deep",
+      "seq": 33,
+      "timestamp": "2026-12-22T15:05:24.350508Z",
+      "type": "verdict_complete",
+      "node": "judge",
+      "title": "演示回放完成",
+      "summary": "暂缓原方案，先试点再复审",
+      "detail": {
+        "verdict_markdown": "## 一、最终裁决与置信度\n演示回放模式 · 暂缓智剪 SaaS 原方案，建议先做小规模试点。示例置信度 85%。\n\n## 二、核心分歧与核验\n| 目标 | 核验意见 |\n| --- | --- |\n| 16 周内上线 | 串行计划需 22 周 [1]，并行排期尚待验证 |\n| 获得 500 名付费用户 | 5% 转化率缺乏试点数据 |\n\n## 三、定量审计与翻转条件\n审计确认超出 6 周和 7,000 元 [2]。假设节支额在 0 至 14,000 元间均匀分布，2,000 次采样中仅 48.7% 低于预算上限 [3]。并行开发不能填补资金缺口。\n\n以下条件全部满足后，改为建议立项。\n\n- 总预算降至 35,000 元以内\n- 交付排期缩短至 16 周以内\n- 试点付费转化率达到 5%\n\n## 四、分阶段执行建议与来源清单\n先试用脚本和字幕功能，记录实际付费率。再核定渲染成本与排期，提交复审。\n\n[1] 智剪 SaaS 立项计划书 · doc02#c02\n\n[2] timeline_budget_audit\n\n[3] monte_carlo_sensitivity（种子 42）",
+        "flip_conditions": [
+          "总预算降至 35,000 元以内",
+          "交付排期缩短至 16 周以内",
+          "试点付费转化率达到 5%"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "demo-1",
+            "source_type": "rag",
+            "title": "智剪 SaaS 立项计划书 · 研发周期",
+            "ref": "doc02#c02",
+            "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。",
+            "score": 1.0
+          },
+          {
+            "evidence_id": "demo-2",
+            "source_type": "mcp",
+            "title": "timeline_budget_audit",
+            "ref": "timeline_budget_audit",
+            "snippet": "{\"total_weeks\": 22, \"total_budget\": 42000, \"is_feasible\": false, \"week_utilization\": 1.375, \"budget_utilization\": 1.2, \"conflicts\": [\"预算超限：42000 > 35000\", \"工期超限：22 > 16\"]}",
+            "score": 1.0
+          },
+          {
+            "evidence_id": "demo-3",
+            "source_type": "mcp",
+            "title": "monte_carlo_sensitivity",
+            "ref": "monte_carlo_sensitivity",
+            "snippet": "{\"option_a_win_rate\": 0.487, \"option_b_win_rate\": 0.513, \"tie_rate\": 0.0, \"delta_p10\": -5572.27, \"delta_p50\": -123.39, \"delta_p90\": 5537.15, \"top_flip_factors\": [{\"name\": \"节支额\", \"flip_threshold\": 7000, \"sensitivity\": 1.0, \"reachable\": true}]}",
+            "score": 1.0
+          }
+        ],
+        "total_tokens": {
+          "input": 0,
+          "output": 0
+        },
+        "duration_sec": 0.002
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    }
+  ],
+  "stream_simple": [
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 1,
+      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "type": "session_started",
+      "node": "system",
+      "title": "演示回放模式",
+      "summary": "离线演示回放 · 智剪 SaaS 固定案例",
+      "detail": {
+        "demo_mode": true,
+        "question": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？",
+        "pipeline_mode": "simple"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 2,
+      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "type": "skill_loaded",
+      "node": "system",
+      "title": "载入演示规范",
+      "summary": "三角信源互证与防幻觉纪律",
+      "detail": {
+        "skill_id": "evidence-triangulation",
+        "name": "三角信源互证与防幻觉纪律",
+        "path": "skills/evidence-triangulation/SKILL.md",
+        "target_roles": [
+          "advocate",
+          "red_team",
+          "quick_advisor"
+        ],
+        "content_preview": "先查私有档案，区分事实、推演与待核实假设。"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 3,
+      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "type": "skill_loaded",
+      "node": "system",
+      "title": "载入演示规范",
+      "summary": "红队事前验尸纪律",
+      "detail": {
+        "skill_id": "premortem-redteam",
+        "name": "红队事前验尸纪律",
+        "path": "skills/premortem-redteam/SKILL.md",
+        "target_roles": [
+          "red_team"
+        ],
+        "content_preview": "倒推失败路径，核查乐观假设。"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 4,
+      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "type": "skill_loaded",
+      "node": "system",
+      "title": "载入演示规范",
+      "summary": "定量审计与禁止心算纪律",
+      "detail": {
+        "skill_id": "quantitative-rigor",
+        "name": "定量审计与禁止心算纪律",
+        "path": "skills/quantitative-rigor/SKILL.md",
+        "target_roles": [
+          "auditor"
+        ],
+        "content_preview": "优先审计硬约束与翻转阈值。"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 5,
+      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "type": "skill_loaded",
+      "node": "system",
+      "title": "载入演示规范",
+      "summary": "首席裁决与翻转条件撰写纪律",
+      "detail": {
+        "skill_id": "verdict-precision",
+        "name": "首席裁决与翻转条件撰写纪律",
+        "path": "skills/verdict-precision/SKILL.md",
+        "target_roles": [
+          "judge"
+        ],
+        "content_preview": "明确裁决与可执行的翻转条件。"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 6,
+      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "type": "tool_registered",
+      "node": "system",
+      "title": "本地档案",
+      "summary": "智剪立项计划书",
+      "detail": {
+        "source": "rag",
+        "tools": [
+          {
+            "name": "rag_search",
+            "description": "检索私有档案片段"
+          }
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 7,
+      "timestamp": "2026-12-22T15:05:24.352607Z",
+      "type": "scope_clarification",
+      "node": "scope",
+      "title": "案情确认",
+      "summary": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？",
+      "detail": {
+        "need_clarification": false,
+        "clarification_question": "",
+        "case_brief": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 8,
+      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "type": "route_decision",
+      "node": "router",
+      "title": "演示路径",
+      "summary": "单兵快速核对计划书",
+      "detail": {
+        "requested_mode": "simple",
+        "resolved_mode": "simple",
+        "confidence": 1.0,
+        "reason": "单兵快速核对计划书"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 9,
+      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "type": "agent_started",
+      "node": "advocate",
+      "title": "开始取证",
+      "summary": "快速核对资源上限",
+      "detail": {
+        "role": "quick_advisor",
+        "round": 1,
+        "task": "快速核对资源上限"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 10,
+      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "type": "agent_thought",
+      "node": "advocate",
+      "title": "核查重点",
+      "summary": "快速核对资源上限",
+      "detail": {
+        "role": "quick_advisor",
+        "round": 1,
+        "tools": [
+          "rag_search"
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 11,
+      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "type": "tool_start",
+      "node": "advocate",
+      "title": "演示工具调用",
+      "summary": "rag_search",
+      "detail": {
+        "role": "quick_advisor",
+        "round": 1,
+        "tool": "rag_search",
+        "args": {
+          "query": "智剪 研发周期 预算",
+          "top_k": 1
+        },
+        "source": "rag"
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 12,
+      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "type": "tool_end",
+      "node": "advocate",
+      "title": "演示工具结果",
+      "summary": "rag_search",
+      "detail": {
+        "role": "quick_advisor",
+        "round": 1,
+        "tool": "rag_search",
+        "args": {
+          "query": "智剪 研发周期 预算",
+          "top_k": 1
+        },
+        "source": "rag",
+        "result": {
+          "chunk_id": "doc02#c02",
+          "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。"
+        },
+        "ok": true,
+        "duration_ms": 0
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 13,
+      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "type": "agent_compressed",
+      "node": "advocate",
+      "title": "取证笔记",
+      "summary": "计划书列出的串行总工期为 22 周，预算为 42,000 元，均超限。",
+      "detail": {
+        "role": "quick_advisor",
+        "round": 1,
+        "brief": "计划书列出的串行总工期为 22 周，预算为 42,000 元，均超限。",
+        "tool_call_count": 1
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 14,
+      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "type": "claim_verified",
+      "node": "verifier",
+      "title": "声明核验",
+      "summary": "已证实、存疑、未证实各一项",
+      "detail": {
+        "total_claims": 3,
+        "verified": 1,
+        "disputed": 1,
+        "unverified": 1,
+        "checks": [
+          {
+            "claim": "串行共 22 周，预算 42,000 元",
+            "status": "verified",
+            "evidence_ref": "doc02#c02",
+            "note": "两项均超过立项上限。"
+          },
+          {
+            "claim": "原方案能在 16 周内上线",
+            "status": "disputed",
+            "evidence_ref": "doc02#c02",
+            "note": "串行计划超期，尚无可行的并行排期。"
+          },
+          {
+            "claim": "首月付费转化率达到 5%",
+            "status": "unverified",
+            "evidence_ref": "",
+            "note": "缺少试点转化数据。"
+          }
+        ]
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "run_id": "gh-demo-simple",
+      "seq": 15,
+      "timestamp": "2026-12-22T15:05:24.353618Z",
+      "type": "verdict_complete",
+      "node": "judge",
+      "title": "演示回放完成",
+      "summary": "暂缓原方案，先试点再复审",
+      "detail": {
+        "verdict_markdown": "## 一、最终裁决与置信度\n演示回放模式 · 暂缓智剪 SaaS 原方案，建议先做小规模试点。示例置信度 85%。\n\n## 二、核心分歧与核验\n| 目标 | 核验意见 |\n| --- | --- |\n| 16 周内上线 | 串行计划需 22 周 [1]，并行排期尚待验证 |\n| 获得 500 名付费用户 | 5% 转化率缺乏试点数据 |\n\n## 三、定量审计与翻转条件\n按计划书串行估算，工期超出 6 周，预算超出 7,000 元 [1]。\n\n以下条件全部满足后，改为建议立项。\n\n- 总预算降至 35,000 元以内\n- 交付排期缩短至 16 周以内\n- 试点付费转化率达到 5%\n\n## 四、分阶段执行建议与来源清单\n先试用脚本和字幕功能，记录实际付费率。再核定渲染成本与排期，提交复审。\n\n[1] 智剪 SaaS 立项计划书 · doc02#c02",
+        "flip_conditions": [
+          "总预算降至 35,000 元以内",
+          "交付排期缩短至 16 周以内",
+          "试点付费转化率达到 5%"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "demo-1",
+            "source_type": "rag",
+            "title": "智剪 SaaS 立项计划书 · 研发周期",
+            "ref": "doc02#c02",
+            "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。",
+            "score": 1.0
+          }
+        ],
+        "total_tokens": {
+          "input": 0,
+          "output": 0
+        },
+        "duration_sec": 0.0
+      },
+      "tokens": {
+        "input": 0,
+        "output": 0
+      }
+    }
+  ],
+  "history": [
+    {
+      "run_id": "gh-demo-deep",
+      "question": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？",
+      "mode": "deep",
+      "resolved_mode": "deep",
+      "demo_mode": true,
+      "status": "complete",
+      "created_at": "2026-12-22T15:05:24.348510Z",
+      "duration_sec": 4.8,
+      "total_tokens": {
+        "input": 0,
+        "output": 0
+      },
+      "verdict_markdown": "## 一、最终裁决与置信度\n演示回放模式 · 暂缓智剪 SaaS 原方案，建议先做小规模试点。示例置信度 85%。\n\n## 二、核心分歧与核验\n| 目标 | 核验意见 |\n| --- | --- |\n| 16 周内上线 | 串行计划需 22 周 [1]，并行排期尚待验证 |\n| 获得 500 名付费用户 | 5% 转化率缺乏试点数据 |\n\n## 三、定量审计与翻转条件\n审计确认超出 6 周和 7,000 元 [2]。假设节支额在 0 至 14,000 元间均匀分布，2,000 次采样中仅 48.7% 低于预算上限 [3]。并行开发不能填补资金缺口。\n\n以下条件全部满足后，改为建议立项。\n\n- 总预算降至 35,000 元以内\n- 交付排期缩短至 16 周以内\n- 试点付费转化率达到 5%\n\n## 四、分阶段执行建议与来源清单\n先试用脚本和字幕功能，记录实际付费率。再核定渲染成本与排期，提交复审。\n\n[1] 智剪 SaaS 立项计划书 · doc02#c02\n\n[2] timeline_budget_audit\n\n[3] monte_carlo_sensitivity（种子 42）",
+      "flip_conditions": [
+        "总预算降至 35,000 元以内",
+        "交付排期缩短至 16 周以内",
+        "试点付费转化率达到 5%"
+      ],
+      "evidence_items": [
+        {
+          "evidence_id": "demo-1",
+          "source_type": "rag",
+          "title": "智剪 SaaS 立项计划书 · 研发周期",
+          "ref": "doc02#c02",
+          "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。",
+          "score": 1.0
+        },
+        {
+          "evidence_id": "demo-2",
+          "source_type": "mcp",
+          "title": "timeline_budget_audit",
+          "ref": "timeline_budget_audit",
+          "snippet": "{\"total_weeks\": 22, \"total_budget\": 42000, \"is_feasible\": false, \"week_utilization\": 1.375, \"budget_utilization\": 1.2, \"conflicts\": [\"预算超限：42000 > 35000\", \"工期超限：22 > 16\"]}",
+          "score": 1.0
+        },
+        {
+          "evidence_id": "demo-3",
+          "source_type": "mcp",
+          "title": "monte_carlo_sensitivity",
+          "ref": "monte_carlo_sensitivity",
+          "snippet": "{\"option_a_win_rate\": 0.487, \"option_b_win_rate\": 0.513, \"tie_rate\": 0.0, \"delta_p10\": -5572.27, \"delta_p50\": -123.39, \"delta_p90\": 5537.15, \"top_flip_factors\": [{\"name\": \"节支额\", \"flip_threshold\": 7000, \"sensitivity\": 1.0, \"reachable\": true}]}",
+          "score": 1.0
+        }
+      ],
+      "events": [
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 1,
+          "timestamp": "2026-12-22T15:05:24.348510Z",
+          "type": "session_started",
+          "node": "system",
+          "title": "演示回放模式",
+          "summary": "离线演示回放 · 智剪 SaaS 固定案例",
+          "detail": {
+            "demo_mode": true,
+            "question": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？",
+            "pipeline_mode": "deep"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 2,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "skill_loaded",
+          "node": "system",
+          "title": "载入演示规范",
+          "summary": "三角信源互证与防幻觉纪律",
+          "detail": {
+            "skill_id": "evidence-triangulation",
+            "name": "三角信源互证与防幻觉纪律",
+            "path": "skills/evidence-triangulation/SKILL.md",
+            "target_roles": [
+              "advocate",
+              "red_team",
+              "quick_advisor"
+            ],
+            "content_preview": "先查私有档案，区分事实、推演与待核实假设。"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 3,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "skill_loaded",
+          "node": "system",
+          "title": "载入演示规范",
+          "summary": "红队事前验尸纪律",
+          "detail": {
+            "skill_id": "premortem-redteam",
+            "name": "红队事前验尸纪律",
+            "path": "skills/premortem-redteam/SKILL.md",
+            "target_roles": [
+              "red_team"
+            ],
+            "content_preview": "倒推失败路径，核查乐观假设。"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 4,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "skill_loaded",
+          "node": "system",
+          "title": "载入演示规范",
+          "summary": "定量审计与禁止心算纪律",
+          "detail": {
+            "skill_id": "quantitative-rigor",
+            "name": "定量审计与禁止心算纪律",
+            "path": "skills/quantitative-rigor/SKILL.md",
+            "target_roles": [
+              "auditor"
+            ],
+            "content_preview": "优先审计硬约束与翻转阈值。"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 5,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "skill_loaded",
+          "node": "system",
+          "title": "载入演示规范",
+          "summary": "首席裁决与翻转条件撰写纪律",
+          "detail": {
+            "skill_id": "verdict-precision",
+            "name": "首席裁决与翻转条件撰写纪律",
+            "path": "skills/verdict-precision/SKILL.md",
+            "target_roles": [
+              "judge"
+            ],
+            "content_preview": "明确裁决与可执行的翻转条件。"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 6,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_registered",
+          "node": "system",
+          "title": "本地档案",
+          "summary": "智剪立项计划书",
+          "detail": {
+            "source": "rag",
+            "tools": [
+              {
+                "name": "rag_search",
+                "description": "检索私有档案片段"
+              }
+            ]
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 7,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_registered",
+          "node": "system",
+          "title": "定量工具",
+          "summary": "预算审计与敏感性分析",
+          "detail": {
+            "source": "mcp",
+            "tools": [
+              {
+                "name": "timeline_budget_audit",
+                "description": "核查串行工期与预算上限"
+              },
+              {
+                "name": "monte_carlo_sensitivity",
+                "description": "采样估算节支对预算的影响"
+              }
+            ]
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 8,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "scope_clarification",
+          "node": "scope",
+          "title": "案情确认",
+          "summary": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？",
+          "detail": {
+            "need_clarification": false,
+            "clarification_question": "",
+            "case_brief": "智剪 SaaS 能否在 16 周、35,000 元内上线并获取 500 名付费用户？"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 9,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "route_decision",
+          "node": "router",
+          "title": "演示路径",
+          "summary": "工期与预算同时受限，需要三方交叉核查",
+          "detail": {
+            "requested_mode": "deep",
+            "resolved_mode": "deep",
+            "confidence": 1.0,
+            "reason": "工期与预算同时受限，需要三方交叉核查"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 10,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "supervisor_dispatch",
+          "node": "supervisor",
+          "title": "首轮派发",
+          "summary": "三方独立取证",
+          "detail": {
+            "round": 1,
+            "tasks": [
+              {
+                "agent": "advocate",
+                "focus": "核对产品收益与首批付费目标"
+              },
+              {
+                "agent": "red_team",
+                "focus": "审查转化率与交付假设"
+              },
+              {
+                "agent": "auditor",
+                "focus": "核算串行工期和资金缺口"
+              }
+            ]
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 11,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_started",
+          "node": "advocate",
+          "title": "开始取证",
+          "summary": "核对产品收益与首批付费目标",
+          "detail": {
+            "role": "advocate",
+            "round": 1,
+            "task": "核对产品收益与首批付费目标"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 12,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_thought",
+          "node": "advocate",
+          "title": "核查重点",
+          "summary": "核对产品收益与首批付费目标",
+          "detail": {
+            "role": "advocate",
+            "round": 1,
+            "tools": [
+              "rag_search"
+            ]
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 13,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_start",
+          "node": "advocate",
+          "title": "演示工具调用",
+          "summary": "rag_search",
+          "detail": {
+            "role": "advocate",
+            "round": 1,
+            "tool": "rag_search",
+            "args": {
+              "query": "智剪 研发周期 预算",
+              "top_k": 1
+            },
+            "source": "rag"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 14,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_end",
+          "node": "advocate",
+          "title": "演示工具结果",
+          "summary": "rag_search",
+          "detail": {
+            "role": "advocate",
+            "round": 1,
+            "tool": "rag_search",
+            "args": {
+              "query": "智剪 研发周期 预算",
+              "top_k": 1
+            },
+            "source": "rag",
+            "result": {
+              "chunk_id": "doc02#c02",
+              "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。"
+            },
+            "ok": true,
+            "duration_ms": 0
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 15,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_compressed",
+          "node": "advocate",
+          "title": "取证笔记",
+          "summary": "先推出脚本和字幕功能，可用小规模试点验证付费意愿。",
+          "detail": {
+            "role": "advocate",
+            "round": 1,
+            "brief": "先推出脚本和字幕功能，可用小规模试点验证付费意愿。",
+            "tool_call_count": 1
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 16,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_started",
+          "node": "red_team",
+          "title": "开始取证",
+          "summary": "审查转化率与交付假设",
+          "detail": {
+            "role": "red_team",
+            "round": 1,
+            "task": "审查转化率与交付假设"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 17,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_thought",
+          "node": "red_team",
+          "title": "核查重点",
+          "summary": "审查转化率与交付假设",
+          "detail": {
+            "role": "red_team",
+            "round": 1,
+            "tools": [
+              "rag_search"
+            ]
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 18,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_start",
+          "node": "red_team",
+          "title": "演示工具调用",
+          "summary": "rag_search",
+          "detail": {
+            "role": "red_team",
+            "round": 1,
+            "tool": "rag_search",
+            "args": {
+              "query": "智剪 研发周期 预算",
+              "top_k": 1
+            },
+            "source": "rag"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 19,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_end",
+          "node": "red_team",
+          "title": "演示工具结果",
+          "summary": "rag_search",
+          "detail": {
+            "role": "red_team",
+            "round": 1,
+            "tool": "rag_search",
+            "args": {
+              "query": "智剪 研发周期 预算",
+              "top_k": 1
+            },
+            "source": "rag",
+            "result": {
+              "chunk_id": "doc02#c02",
+              "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。"
+            },
+            "ok": true,
+            "duration_ms": 0
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 20,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_compressed",
+          "node": "red_team",
+          "title": "取证笔记",
+          "summary": "首月 10,000 名注册用户及 5% 付费转化率均属假设。",
+          "detail": {
+            "role": "red_team",
+            "round": 1,
+            "brief": "首月 10,000 名注册用户及 5% 付费转化率均属假设。",
+            "tool_call_count": 1
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 21,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_started",
+          "node": "auditor",
+          "title": "开始取证",
+          "summary": "核算串行工期和资金缺口",
+          "detail": {
+            "role": "auditor",
+            "round": 1,
+            "task": "核算串行工期和资金缺口"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 22,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_thought",
+          "node": "auditor",
+          "title": "核查重点",
+          "summary": "核算串行工期和资金缺口",
+          "detail": {
+            "role": "auditor",
+            "round": 1,
+            "tools": [
+              "timeline_budget_audit",
+              "monte_carlo_sensitivity"
+            ]
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 23,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_start",
+          "node": "auditor",
+          "title": "演示工具调用",
+          "summary": "timeline_budget_audit",
+          "detail": {
+            "role": "auditor",
+            "round": 1,
+            "tool": "timeline_budget_audit",
+            "args": {
+              "max_budget": 35000,
+              "max_weeks": 16,
+              "tasks": [
+                {
+                  "name": "脚本引擎",
+                  "weeks": 5,
+                  "budget": 4000
+                },
+                {
+                  "name": "云端渲染",
+                  "weeks": 7,
+                  "budget": 14000
+                },
+                {
+                  "name": "前端上线",
+                  "weeks": 6,
+                  "budget": 9000
+                },
+                {
+                  "name": "推广测试",
+                  "weeks": 4,
+                  "budget": 15000
+                }
+              ]
+            },
+            "source": "mcp"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 24,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_end",
+          "node": "auditor",
+          "title": "演示工具结果",
+          "summary": "timeline_budget_audit",
+          "detail": {
+            "role": "auditor",
+            "round": 1,
+            "tool": "timeline_budget_audit",
+            "args": {
+              "max_budget": 35000,
+              "max_weeks": 16,
+              "tasks": [
+                {
+                  "name": "脚本引擎",
+                  "weeks": 5,
+                  "budget": 4000
+                },
+                {
+                  "name": "云端渲染",
+                  "weeks": 7,
+                  "budget": 14000
+                },
+                {
+                  "name": "前端上线",
+                  "weeks": 6,
+                  "budget": 9000
+                },
+                {
+                  "name": "推广测试",
+                  "weeks": 4,
+                  "budget": 15000
+                }
+              ]
+            },
+            "source": "mcp",
+            "result": {
+              "total_weeks": 22,
+              "total_budget": 42000,
+              "is_feasible": false,
+              "week_utilization": 1.375,
+              "budget_utilization": 1.2,
+              "conflicts": [
+                "预算超限：42000 > 35000",
+                "工期超限：22 > 16"
+              ]
+            },
+            "ok": true,
+            "duration_ms": 0
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 25,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_start",
+          "node": "auditor",
+          "title": "演示工具调用",
+          "summary": "monte_carlo_sensitivity",
+          "detail": {
+            "role": "auditor",
+            "round": 1,
+            "tool": "monte_carlo_sensitivity",
+            "args": {
+              "base_option_a": 35000,
+              "base_option_b": 42000,
+              "iterations": 2000,
+              "seed": 42,
+              "factors": [
+                {
+                  "name": "节支额",
+                  "impact_a_min": 0,
+                  "impact_a_max": 0,
+                  "impact_b_min": -14000,
+                  "impact_b_max": 0
+                }
+              ]
+            },
+            "source": "mcp"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 26,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "tool_end",
+          "node": "auditor",
+          "title": "演示工具结果",
+          "summary": "monte_carlo_sensitivity",
+          "detail": {
+            "role": "auditor",
+            "round": 1,
+            "tool": "monte_carlo_sensitivity",
+            "args": {
+              "base_option_a": 35000,
+              "base_option_b": 42000,
+              "iterations": 2000,
+              "seed": 42,
+              "factors": [
+                {
+                  "name": "节支额",
+                  "impact_a_min": 0,
+                  "impact_a_max": 0,
+                  "impact_b_min": -14000,
+                  "impact_b_max": 0
+                }
+              ]
+            },
+            "source": "mcp",
+            "result": {
+              "option_a_win_rate": 0.487,
+              "option_b_win_rate": 0.513,
+              "tie_rate": 0.0,
+              "delta_p10": -5572.27,
+              "delta_p50": -123.39,
+              "delta_p90": 5537.15,
+              "top_flip_factors": [
+                {
+                  "name": "节支额",
+                  "flip_threshold": 7000,
+                  "sensitivity": 1.0,
+                  "reachable": true
+                }
+              ]
+            },
+            "ok": true,
+            "duration_ms": 0
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 27,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_compressed",
+          "node": "auditor",
+          "title": "取证笔记",
+          "summary": "超出 6 周和 7,000 元。假设均匀节支 0 至 14,000 元，48.7% 的样本低于预算。",
+          "detail": {
+            "role": "auditor",
+            "round": 1,
+            "brief": "超出 6 周和 7,000 元。假设均匀节支 0 至 14,000 元，48.7% 的样本低于预算。",
+            "tool_call_count": 2
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 28,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "cross_exam_started",
+          "node": "cross_exam",
+          "title": "交叉质证",
+          "summary": "并行开发能解决 7,000 元的资金缺口吗？",
+          "detail": {
+            "disputes": [
+              {
+                "topic": "并行开发与预算",
+                "attacker": "red_team",
+                "defender": "advocate",
+                "challenge": "并行开发能解决 7,000 元的资金缺口吗？"
+              }
+            ]
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 29,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_started",
+          "node": "advocate",
+          "title": "开始回应",
+          "summary": "并行开发能解决 7,000 元的资金缺口吗？",
+          "detail": {
+            "role": "advocate",
+            "round": 2,
+            "task": "并行开发能解决 7,000 元的资金缺口吗？"
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 30,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_thought",
+          "node": "advocate",
+          "title": "核查重点",
+          "summary": "并行开发能解决 7,000 元的资金缺口吗？",
+          "detail": {
+            "role": "advocate",
+            "round": 2,
+            "tools": []
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 31,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "agent_compressed",
+          "node": "advocate",
+          "title": "质证回应",
+          "summary": "并行只能缩短工期。建议暂缓云端渲染，重新报价后再审。",
+          "detail": {
+            "role": "advocate",
+            "round": 2,
+            "brief": "并行只能缩短工期。建议暂缓云端渲染，重新报价后再审。",
+            "tool_call_count": 0
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 32,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "claim_verified",
+          "node": "verifier",
+          "title": "声明核验",
+          "summary": "已证实、存疑、未证实各一项",
+          "detail": {
+            "total_claims": 3,
+            "verified": 1,
+            "disputed": 1,
+            "unverified": 1,
+            "checks": [
+              {
+                "claim": "串行共 22 周，预算 42,000 元",
+                "status": "verified",
+                "evidence_ref": "timeline_budget_audit",
+                "note": "两项均超过立项上限。"
+              },
+              {
+                "claim": "原方案能在 16 周内上线",
+                "status": "disputed",
+                "evidence_ref": "doc02#c02",
+                "note": "串行计划超期，尚无可行的并行排期。"
+              },
+              {
+                "claim": "首月付费转化率达到 5%",
+                "status": "unverified",
+                "evidence_ref": "",
+                "note": "缺少试点转化数据。"
+              }
+            ]
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "run_id": "gh-demo-deep",
+          "seq": 33,
+          "timestamp": "2026-12-22T15:05:24.350508Z",
+          "type": "verdict_complete",
+          "node": "judge",
+          "title": "演示回放完成",
+          "summary": "暂缓原方案，先试点再复审",
+          "detail": {
+            "verdict_markdown": "## 一、最终裁决与置信度\n演示回放模式 · 暂缓智剪 SaaS 原方案，建议先做小规模试点。示例置信度 85%。\n\n## 二、核心分歧与核验\n| 目标 | 核验意见 |\n| --- | --- |\n| 16 周内上线 | 串行计划需 22 周 [1]，并行排期尚待验证 |\n| 获得 500 名付费用户 | 5% 转化率缺乏试点数据 |\n\n## 三、定量审计与翻转条件\n审计确认超出 6 周和 7,000 元 [2]。假设节支额在 0 至 14,000 元间均匀分布，2,000 次采样中仅 48.7% 低于预算上限 [3]。并行开发不能填补资金缺口。\n\n以下条件全部满足后，改为建议立项。\n\n- 总预算降至 35,000 元以内\n- 交付排期缩短至 16 周以内\n- 试点付费转化率达到 5%\n\n## 四、分阶段执行建议与来源清单\n先试用脚本和字幕功能，记录实际付费率。再核定渲染成本与排期，提交复审。\n\n[1] 智剪 SaaS 立项计划书 · doc02#c02\n\n[2] timeline_budget_audit\n\n[3] monte_carlo_sensitivity（种子 42）",
+            "flip_conditions": [
+              "总预算降至 35,000 元以内",
+              "交付排期缩短至 16 周以内",
+              "试点付费转化率达到 5%"
+            ],
+            "evidence_items": [
+              {
+                "evidence_id": "demo-1",
+                "source_type": "rag",
+                "title": "智剪 SaaS 立项计划书 · 研发周期",
+                "ref": "doc02#c02",
+                "snippet": "四项任务各需 5、7、6、4 周，预算分别为 4,000、14,000、9,000、15,000 元。",
+                "score": 1.0
+              },
+              {
+                "evidence_id": "demo-2",
+                "source_type": "mcp",
+                "title": "timeline_budget_audit",
+                "ref": "timeline_budget_audit",
+                "snippet": "{\"total_weeks\": 22, \"total_budget\": 42000, \"is_feasible\": false, \"week_utilization\": 1.375, \"budget_utilization\": 1.2, \"conflicts\": [\"预算超限：42000 > 35000\", \"工期超限：22 > 16\"]}",
+                "score": 1.0
+              },
+              {
+                "evidence_id": "demo-3",
+                "source_type": "mcp",
+                "title": "monte_carlo_sensitivity",
+                "ref": "monte_carlo_sensitivity",
+                "snippet": "{\"option_a_win_rate\": 0.487, \"option_b_win_rate\": 0.513, \"tie_rate\": 0.0, \"delta_p10\": -5572.27, \"delta_p50\": -123.39, \"delta_p90\": 5537.15, \"top_flip_factors\": [{\"name\": \"节支额\", \"flip_threshold\": 7000, \"sensitivity\": 1.0, \"reachable\": true}]}",
+                "score": 1.0
+              }
+            ],
+            "total_tokens": {
+              "input": 0,
+              "output": 0
+            },
+            "duration_sec": 0.002
+          },
+          "tokens": {
+            "input": 0,
+            "output": 0
+          }
+        }
+      ]
+    }
+  ]
+}
